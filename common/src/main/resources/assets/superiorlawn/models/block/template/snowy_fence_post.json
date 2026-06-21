@@ -1,0 +1,7 @@
+{
+  "parent": "superiorlawn:block/template/fence_post",
+  "textures": {
+    "particle": "#texture",
+    "top": "minecraft:block/snow"
+  }
+}

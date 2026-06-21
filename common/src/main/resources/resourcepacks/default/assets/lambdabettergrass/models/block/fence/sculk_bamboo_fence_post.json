@@ -1,0 +1,7 @@
+{
+  "parent": "superiorlawn:block/fence/template/bamboo_fence_post",
+  "textures": {
+    "texture": "superiorlawn:block/fence/sculk_bamboo_fence",
+    "top": "superiorlawn:block/fence/sculk_bamboo_fence"
+  }
+}

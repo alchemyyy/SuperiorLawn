@@ -1,0 +1,25 @@
+{
+  "layers": [
+    {
+      "textures": {
+        "top": "superiorlawn:block/grass_block_side_shadow",
+        "side": "minecraft:block/grass_block_side"
+      },
+      "masks": {
+        "blend_up": "superiorlawn:bettergrass/mask/grass_block_side_underlay_blend_up",
+        "arch": "superiorlawn:bettergrass/mask/grass_block_side_underlay_arch_blend"
+      }
+    },
+    {
+      "color_index": 0,
+      "textures": {
+        "top": "minecraft:block/grass_block_top",
+        "side": "minecraft:block/grass_block_side_overlay"
+      },
+      "masks": {
+        "blend_up": "superiorlawn:bettergrass/mask/grass_block_side_blend_up",
+        "arch": "superiorlawn:bettergrass/mask/grass_block_side_arch_blend"
+      }
+    }
+  ]
+}

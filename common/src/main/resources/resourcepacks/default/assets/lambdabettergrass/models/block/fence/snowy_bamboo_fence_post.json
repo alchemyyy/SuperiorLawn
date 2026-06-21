@@ -1,0 +1,7 @@
+{
+  "parent": "superiorlawn:block/fence/template/bamboo_fence_post",
+  "textures": {
+    "texture": "superiorlawn:block/fence/snowy_bamboo_fence",
+    "top": "minecraft:block/snow"
+  }
+}

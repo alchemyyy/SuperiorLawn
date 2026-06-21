@@ -1,0 +1,6 @@
+{
+  "parent": "superiorlawn:block/template/mossy_fence_post",
+  "textures": {
+    "texture": "superiorlawn:block/fence/mossy_spruce_fence_post"
+  }
+}

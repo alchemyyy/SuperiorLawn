@@ -1,0 +1,2 @@
+# SuperiorLawn
+Minecraft better grass mod, unofficially forked from LambdaBetterGrass' last MIT licensed version: https://github.com/LambdAurora/LambdaBetterGrass/tree/cec4025ce0bb1512cda9b816af669135a5b25c89

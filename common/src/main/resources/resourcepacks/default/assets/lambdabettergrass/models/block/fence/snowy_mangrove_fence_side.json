@@ -1,0 +1,6 @@
+{
+  "parent": "superiorlawn:block/template/snowy_fence_side",
+  "textures": {
+    "texture": "superiorlawn:block/fence/snowy_mangrove_fence_side"
+  }
+}

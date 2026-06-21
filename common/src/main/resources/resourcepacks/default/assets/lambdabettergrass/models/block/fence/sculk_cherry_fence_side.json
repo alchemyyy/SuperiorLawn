@@ -1,0 +1,6 @@
+{
+  "parent": "superiorlawn:block/template/sculk_fence_side",
+  "textures": {
+    "texture": "superiorlawn:block/fence/sculk_cherry_fence_side"
+  }
+}
